@@ -52,3 +52,37 @@ also use tailwind as managing responsiveness for all view would be easier and yo
 ```
 please proceed
 ```
+
+---
+
+## Prompt 5: Debugging Status Check Failure
+
+**Purpose**: Fix the issue where the frontend status check was failing due to backend API routing configuration.
+
+```
+Getting error in status check and 
+```
+
+The issue was identified as the catch-all SPA route shadowing the API routes in `backend/main.py` when the frontend build (`dist`) was present. This was fixed by moving the frontend serving logic to the end of the file.
+
+---
+
+## Prompt 6: Update .gitignore
+
+**Purpose**: Ensure `env`, `venv`, and `data` folders are globally ignored.
+
+```
+Now fix my .gitignore file as I don't have to push env or venv or data folder 
+```
+
+The `.gitignore` was updated to change `backend/data/` to `data/` to ignore data directories globally, ensuring project data remains local.
+
+---
+
+## Prompt 7: Documentation Update
+
+**Purpose**: Record the prompts used during the debugging and enhancement session.
+
+```
+update the prompt_used.md 
+```
